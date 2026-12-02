@@ -8,10 +8,10 @@
 ## 👤 ข้อมูลนักศึกษา (Student Information)
 > *ให้นักศึกษาแก้ไขข้อมูลส่วนนี้ให้เป็นข้อมูลจริงของตนเอง*
 
-- **ชื่อ - นามสกุล:** นาย/นางสาว ตัวอย่าง นามสมมุติ
-- **รหัสนักศึกษา:** 68XXXXXXX-X
-- **กลุ่มเรียน (Section):** Section X
-- **อีเมลมหาวิทยาลัย:** example-name@kkumail.com
+- **ชื่อ - นามสกุล:** นาย ประจักษ์ ชาญนอก
+- **รหัสนักศึกษา:** 683380303-7
+- **กลุ่มเรียน (Section):** Section 2
+- **อีเมลมหาวิทยาลัย:** prajak.c@kkumail.com
 
 
 ---
@@ -56,7 +56,7 @@ CP352005_68XXXXXXX-X/
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟡 In Progress | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
 | **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
